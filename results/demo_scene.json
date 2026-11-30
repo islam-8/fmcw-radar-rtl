@@ -1,0 +1,214 @@
+{
+ "config": {
+  "carrier_GHz": 24.125,
+  "bandwidth_MHz": 200.0,
+  "chirp_us": 51.199999999999996,
+  "pri_us": 64.0,
+  "fs_MSps": 10.0,
+  "slope_THz_per_s": 3.90625,
+  "samples_per_chirp": 512,
+  "chirps_per_frame": 64,
+  "range_bins": 256,
+  "range_res_m": 0.749481145,
+  "max_range_m": 191.86717312,
+  "vel_res_mps": 1.5169226542260363,
+  "vel_unambiguous_mps": 48.54152493523316,
+  "cpi_ms": 4.096,
+  "frame_rate_hz": 244.140625,
+  "processing_gain_dB": 41.63266970470215
+ },
+ "noise_sigma_lsb": 4.0,
+ "dc_offset_lsb": [
+  30.0,
+  -20.0
+ ],
+ "seed": 2026,
+ "pfa_design": 1e-05,
+ "targets": [
+  {
+   "label": "UAV-A",
+   "range_m": 62.3,
+   "velocity_mps": 7.4,
+   "range_cpi_centre_m": 62.315,
+   "snr_in_db": -18.0,
+   "snr_cell_db": 23.632669704702153
+  },
+  {
+   "label": "UAV-B",
+   "range_m": 121.1,
+   "velocity_mps": -11.6,
+   "range_cpi_centre_m": 121.076,
+   "snr_in_db": -17.0,
+   "snr_cell_db": 24.632669704702153
+  },
+  {
+   "label": "UAV-C",
+   "range_m": 151.5,
+   "velocity_mps": 18.2,
+   "range_cpi_centre_m": 151.537,
+   "snr_in_db": -13.0,
+   "snr_cell_db": 28.632669704702153
+  },
+  {
+   "label": "pair-1",
+   "range_m": 88.0,
+   "velocity_mps": 3.0,
+   "range_cpi_centre_m": 88.006,
+   "snr_in_db": -16.0,
+   "snr_cell_db": 25.632669704702153
+  },
+  {
+   "label": "pair-2",
+   "range_m": 90.2,
+   "velocity_mps": 3.0,
+   "range_cpi_centre_m": 90.206,
+   "snr_in_db": -16.0,
+   "snr_cell_db": 25.632669704702153
+  }
+ ],
+ "modes": {
+  "CA": {
+   "alpha_full": 1.351593017578125,
+   "alpha_edge": 4.9052886962890625,
+   "cfar_cells": 17,
+   "peaks": 3,
+   "false_peaks": 0,
+   "targets": [
+    {
+     "label": "UAV-A",
+     "detected": true,
+     "range_est_m": 62.324,
+     "velocity_est_mps": 7.503,
+     "range_err_m": 0.009,
+     "velocity_err_mps": 0.103,
+     "margin_over_threshold_db": 11.61
+    },
+    {
+     "label": "UAV-B",
+     "detected": true,
+     "range_est_m": 121.07,
+     "velocity_est_mps": -11.589,
+     "range_err_m": -0.006,
+     "velocity_err_mps": 0.011,
+     "margin_over_threshold_db": 7.77
+    },
+    {
+     "label": "UAV-C",
+     "detected": true,
+     "range_est_m": 151.55,
+     "velocity_est_mps": 18.113,
+     "range_err_m": 0.013,
+     "velocity_err_mps": -0.087,
+     "margin_over_threshold_db": 14.09
+    },
+    {
+     "label": "pair-1",
+     "detected": false
+    },
+    {
+     "label": "pair-2",
+     "detected": false
+    }
+   ]
+  },
+  "SO": {
+   "alpha_full": 5.5823516845703125,
+   "alpha_edge": 4.9052886962890625,
+   "cfar_cells": 25,
+   "peaks": 6,
+   "false_peaks": 1,
+   "targets": [
+    {
+     "label": "UAV-A",
+     "detected": true,
+     "range_est_m": 62.324,
+     "velocity_est_mps": 7.503,
+     "range_err_m": 0.009,
+     "velocity_err_mps": 0.103,
+     "margin_over_threshold_db": 8.88
+    },
+    {
+     "label": "UAV-B",
+     "detected": true,
+     "range_est_m": 121.07,
+     "velocity_est_mps": -11.589,
+     "range_err_m": -0.006,
+     "velocity_err_mps": 0.011,
+     "margin_over_threshold_db": 5.87
+    },
+    {
+     "label": "UAV-C",
+     "detected": true,
+     "range_est_m": 151.55,
+     "velocity_est_mps": 18.113,
+     "range_err_m": 0.013,
+     "velocity_err_mps": -0.087,
+     "margin_over_threshold_db": 11.65
+    },
+    {
+     "label": "pair-1",
+     "detected": true,
+     "range_est_m": 87.964,
+     "velocity_est_mps": 2.995,
+     "range_err_m": -0.042,
+     "velocity_err_mps": -0.005,
+     "margin_over_threshold_db": 9.5
+    },
+    {
+     "label": "pair-2",
+     "detected": true,
+     "range_est_m": 90.243,
+     "velocity_est_mps": 3.132,
+     "range_err_m": 0.037,
+     "velocity_err_mps": 0.132,
+     "margin_over_threshold_db": 5.4
+    }
+   ]
+  }
+ },
+ "statistics": {
+  "frames": 100,
+  "CA": {
+   "pd_per_target": {
+    "UAV-A": 1.0,
+    "UAV-B": 1.0,
+    "UAV-C": 1.0,
+    "pair-1": 0.02,
+    "pair-2": 0.0
+   },
+   "pd_all_targets": 0.604,
+   "pair_resolved": 0.0,
+   "false_peaks_per_frame": 0.11
+  },
+  "GO": {
+   "pd_per_target": {
+    "UAV-A": 1.0,
+    "UAV-B": 1.0,
+    "UAV-C": 1.0,
+    "pair-1": 0.0,
+    "pair-2": 0.0
+   },
+   "pd_all_targets": 0.6,
+   "pair_resolved": 0.0,
+   "false_peaks_per_frame": 0.11
+  },
+  "SO": {
+   "pd_per_target": {
+    "UAV-A": 1.0,
+    "UAV-B": 1.0,
+    "UAV-C": 1.0,
+    "pair-1": 1.0,
+    "pair-2": 1.0
+   },
+   "pd_all_targets": 1.0,
+   "pair_resolved": 1.0,
+   "false_peaks_per_frame": 0.11
+  }
+ },
+ "clutter_removal": {
+  "zero_doppler_row_peak_db_above_noise_off": 63.04289008460066,
+  "zero_doppler_row_peak_db_above_noise_on": 7.700727537377897,
+  "cfar_cells_off": 53,
+  "cfar_cells_on": 17
+ }
+}

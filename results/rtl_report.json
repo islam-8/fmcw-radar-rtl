@@ -1,0 +1,35 @@
+{
+ "adc_clocks_per_sample": 10,
+ "chirp_period_clocks": 6400,
+ "f_clk_mhz": 100.0,
+ "status_register": 0,
+ "all_frames_bit_exact": true,
+ "frames": [
+  {
+   "frame": 0,
+   "bit_exact": true,
+   "n_detections": 25,
+   "range_flush_cycles": 539,
+   "doppler_cycles": 56577,
+   "cfar_cycles": 17030,
+   "total_latency_cycles": 74146,
+   "total_latency_us": 741.46
+  },
+  {
+   "frame": 1,
+   "bit_exact": true,
+   "n_detections": 27,
+   "range_flush_cycles": 539,
+   "doppler_cycles": 56577,
+   "cfar_cycles": 17030,
+   "total_latency_cycles": 74146,
+   "total_latency_us": 741.46
+  }
+ ],
+ "frame_period_us": 4096.0,
+ "latency_us_after_last_sample": 741.46,
+ "processing_duty_cycle": 0.1810205078125,
+ "doppler_cycles_per_range_bin": 221.00390625,
+ "cfar_cycles_per_map_cell": 1.0394287109375,
+ "simulated_clock_cycles": 892128
+}

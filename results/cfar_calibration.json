@@ -1,0 +1,54 @@
+{
+ "hann/hann|N9|ND6|clutter0|G2|T8|mode0|pfa1.000e-05|AF16|AW24|frac2|tw16|mem16|rs6|frames6621|seed20260101": [
+  89049,
+  322099
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode0|pfa1.000e-02|AF16|AW24|frac2|tw16|mem16|rs6|frames100|seed20260101": [
+  24263,
+  62210
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode0|pfa1.000e-03|AF16|AW24|frac2|tw16|mem16|rs6|frames100|seed20260101": [
+  41147,
+  119336
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode0|pfa1.000e-04|AF16|AW24|frac2|tw16|mem16|rs6|frames695|seed20260101": [
+  62334,
+  201595
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode0|pfa1.000e-05|AF16|AW24|frac2|tw16|mem16|rs6|frames6947|seed20260101": [
+  88578,
+  321473
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode1|pfa1.000e-02|AF16|AW24|frac2|tw16|mem16|rs6|frames100|seed20260101": [
+  40491,
+  62210
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode1|pfa1.000e-03|AF16|AW24|frac2|tw16|mem16|rs6|frames100|seed20260101": [
+  69502,
+  119336
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode1|pfa1.000e-04|AF16|AW24|frac2|tw16|mem16|rs6|frames695|seed20260101": [
+  107354,
+  201595
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode1|pfa1.000e-05|AF16|AW24|frac2|tw16|mem16|rs6|frames6947|seed20260101": [
+  153070,
+  321473
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode2|pfa1.000e-02|AF16|AW24|frac2|tw16|mem16|rs6|frames100|seed20260101": [
+  75607,
+  62210
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode2|pfa1.000e-03|AF16|AW24|frac2|tw16|mem16|rs6|frames100|seed20260101": [
+  141214,
+  119336
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode2|pfa1.000e-04|AF16|AW24|frac2|tw16|mem16|rs6|frames695|seed20260101": [
+  232600,
+  201595
+ ],
+ "hann/hann|N9|ND6|clutter1|G2|T8|mode2|pfa1.000e-05|AF16|AW24|frac2|tw16|mem16|rs6|frames6947|seed20260101": [
+  365845,
+  321473
+ ]
+}

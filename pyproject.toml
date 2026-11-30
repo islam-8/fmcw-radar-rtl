@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fmcw-radar-rtl"
+version = "1.0.0"
+description = "FMCW radar range-Doppler + CFAR processor: synthesizable Verilog RTL with a bit-exact Python golden model"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["fmcwrdp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "rtl: needs Icarus Verilog (iverilog + vvp)",
+    "slow: full-size RTL simulation (~1 min)",
+]

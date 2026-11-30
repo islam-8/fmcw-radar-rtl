@@ -1,0 +1,38 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install EDA tools
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends iverilog verilator yosys
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: RTL lint (Verilator -Wall, Icarus -Wall)
+        run: make lint
+
+      - name: Regression (model tests + bit-exact RTL simulation, incl. full-size frames)
+        run: make test
+
+      - name: Synthesis smoke test (Yosys, Xilinx 7-series mapping)
+        run: make synth
+
+      - name: Upload synthesis report
+        uses: actions/upload-artifact@v4
+        with:
+          name: synth-xc7
+          path: results/synth_xc7.*

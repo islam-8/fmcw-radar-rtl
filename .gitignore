@@ -1,0 +1,21 @@
+# build / simulation products
+build/
+*.vvp
+*.vcd
+*.fst
+obj_dir/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
